@@ -32,6 +32,30 @@ This repository contains our series of works on **HR-NVC**.
 
 <br>
 
+## **Results**
+
+Fidelity-oriented compression (PSNR):
+
+<div align="center">
+  <a href="figures/rd_3x3.pdf">
+    <img src="figures/rd_3x3.png" alt="PSNR rate-distortion curves" width="900">
+  </a>
+</div>
+
+Perceptual-quality-oriented compression (LPIPS and DISTS):
+
+<div align="center">
+  <a href="figures/rd_perc_3x4.pdf">
+    <img src="figures/rd_perc_3x4.png" alt="Perceptual rate-distortion curves" width="1100">
+  </a>
+</div>
+
+<br>
+
+---
+
+<br>
+
 ## **Citation**
 
 If you find **DVC-SHBMM**, **HR-NVC**, or **HR-NVC++** helpful in your research, we kindly ask you to consider citing the following papers:
