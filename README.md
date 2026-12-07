@@ -24,6 +24,7 @@ This repository contains our series of works on **HR-NVC**.
 #### **HR-NVC**: High Resolution Neural Video Coding with Bi-directional Confidence-Guided Reference Information Modeling, CVPR26, Highlight
 - Systematically organizes and models reference signals across both temporal directions, enabling interpretable and efficient B-frame compression.
 - Presents **the first NVC evaluated on 4K-resolution videos**.
+- [Code](HR-NVC/)
 
 <br>
 
@@ -33,7 +34,7 @@ This repository contains our series of works on **HR-NVC**.
 
 ## **Citation**
 
-If you find **DVC-SHBMM** or **HR-NVC** helpful in your research, we kindly ask you to consider citing the following papers:
+If you find **DVC-SHBMM**, **HR-NVC**, or **HR-NVC++** helpful in your research, we kindly ask you to consider citing the following papers:
 
 - **DVC-SHBMM**
   ```bibtex
@@ -43,7 +44,8 @@ If you find **DVC-SHBMM** or **HR-NVC** helpful in your research, we kindly ask 
     booktitle={In Proceedings of the 32nd ACM International Conference on Multimedia},
     year={2024}
   }
-  
+  ```
+
 - **HR-NVC (CVPR 2026)**
   ```bibtex
   @inproceedings{ye2026hrnvc,
@@ -52,3 +54,15 @@ If you find **DVC-SHBMM** or **HR-NVC** helpful in your research, we kindly ask 
     booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
     year={2026}
   }
+  ```
+
+- **HR-NVC++ ([arXiv 2026](https://arxiv.org/abs/2611.15670))**
+  ```bibtex
+  @article{ye2026hrnvcpp,
+    title={HR-NVC++: Unified Ultra-High-Resolution Neural Video Coding with Confidence-Guided Spatial-Temporal Cues},
+    author={Feng Ye and Lijiong Chen and Kai Zhang and Li Zhang and Chuanmin Jia},
+    journal={arXiv preprint arXiv:2611.15670},
+    year={2026},
+    url={https://arxiv.org/abs/2611.15670}
+  }
+  ```

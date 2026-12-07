@@ -1,0 +1,49 @@
+{
+    "root_path": "/path/to/png/folder/",
+    "test_classes": {
+        "HEVC_B": {
+            "test": 1,
+            "base_path": "",
+            "src_type": "png",
+            "sequences": {
+                "BQTerrace_1920x1080_60":       {"width": 1920, "height": 1080, "frames": 97, "gop": 32},
+                "BasketballDrive_1920x1080_50": {"width": 1920, "height": 1080, "frames": 97, "gop": 32},
+                "Cactus_1920x1080_50":          {"width": 1920, "height": 1080, "frames": 97, "gop": 32},
+                "Kimono_1920x1080_24":          {"width": 1920, "height": 1080, "frames": 97, "gop": 32},
+                "ParkScene_1920x1080_24":       {"width": 1920, "height": 1080, "frames": 97, "gop": 32}
+            }
+        },
+        "HEVC_C": {
+            "test": 1,
+            "base_path": "",
+            "src_type": "png",
+            "sequences": {
+                "BQMall_832x480_60":            {"width": 832, "height": 480, "frames": 97, "gop": 32},
+                "BasketballDrill_832x480_50":   {"width": 832, "height": 480, "frames": 97, "gop": 32},
+                "PartyScene_832x480_50":        {"width": 832, "height": 480, "frames": 97, "gop": 32},
+                "RaceHorsesC_832x480_30":       {"width": 832, "height": 480, "frames": 97, "gop": 32}
+            }
+        },
+        "HEVC_D": {
+            "test": 1,
+            "base_path": "",
+            "src_type": "png",
+            "sequences": {
+                "BasketballPass_416x240_50":    {"width": 416, "height": 240, "frames": 97, "gop": 32},
+                "BlowingBubbles_416x240_50":    {"width": 416, "height": 240, "frames": 97, "gop": 32},
+                "BQSquare_416x240_60":          {"width": 416, "height": 240, "frames": 97, "gop": 32},
+                "RaceHorses_416x240_30":        {"width": 416, "height": 240, "frames": 97, "gop": 32}
+            }
+        },
+        "HEVC_E": {
+            "test": 1,
+            "base_path": "",
+            "src_type": "png",
+            "sequences": {
+                "FourPeople_1280x720_60":       {"width": 1280, "height": 720, "frames": 97, "gop": 32},
+                "Johnny_1280x720_60":           {"width": 1280, "height": 720, "frames": 97, "gop": 32},
+                "KristenAndSara_1280x720_60":   {"width": 1280, "height": 720, "frames": 97, "gop": 32}
+            }
+        }
+    }
+}

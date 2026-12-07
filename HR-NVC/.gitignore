@@ -1,0 +1,7 @@
+checkpoints/release/*.pth
+checkpoints/release/*.pth.tar
+__pycache__/
+*.py[cod]
+out_bin/
+decoded_frames/
+output_*.json
