@@ -10,7 +10,7 @@ pip install -r requirements.txt
 
 ## Test
 
-Download the I- and B-frame checkpoints from [PKU Disk](https://disk.pku.edu.cn/anyshare/zh-cn/dir/1ED70415BEB6469EAF0F39A04EA810FE/67C41C64849B4A99B77DA5FC1B71393D) and place `cvpr2023_image_psnr.pth.tar` and `hrnvc_b_frame_weights.pth` in `checkpoints/release/`.
+Download the I- and B-frame checkpoints from [PKU Disk](https://disk.pku.edu.cn/link/AAA1F6AF173FF24AC4A4A853C861FDDD79) (password: `mhao`) and place `cvpr2023_image_psnr.pth.tar` and `hrnvc_b_frame_weights.pth` in `checkpoints/release/`.
 
 Configure the PNG dataset in `dataset_config_example_rgb.json`; images are named `im00001.png`, `im00002.png`, and so on.
 
