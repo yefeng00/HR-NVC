@@ -116,9 +116,9 @@ class ConfLSQEstimator(nn.Module):
         ]
         self.register_buffer("param_scale", torch.tensor(scale, dtype=torch.float32))
 
-    def _coarse_flow(self, x_cur, x_ref):
-        x_cur = F.avg_pool2d(x_cur, self.downsample)
-        x_ref = F.avg_pool2d(x_ref, self.downsample)
+    def _coarse_flow(self, x_cur, x_ref, downsample):
+        x_cur = F.avg_pool2d(x_cur, downsample)
+        x_ref = F.avg_pool2d(x_ref, downsample)
         h, w = x_cur.shape[2], x_cur.shape[3]
         ph = (32 - h % 32) % 32
         pw = (32 - w % 32) % 32
@@ -132,16 +132,20 @@ class ConfLSQEstimator(nn.Module):
             flow = flow[:, :, :h, :w]
         return flow, x_cur, x_ref
 
-    def _conf_input(self, flow, xc, xr):
+    def _conf_input(self, flow, xc, xr, downsample):
         with torch.no_grad():
             pred = flow_warp(xr, flow)
             err = (xc - pred).abs().mean(dim=1, keepdim=True)
-        feat_in = torch.cat([flow / 32.0, xc, pred, err], dim=1)
+        flow_scale = self.downsample / downsample
+        feat_in = torch.cat([flow * flow_scale / 32.0, xc, pred, err], dim=1)
         if self.normalize == "zero_mean":
             feat_in = feat_in * 2.0 - 1.0
         return feat_in
 
     def forward(self, x_cur, x_ref):
-        flow, xc, xr = self._coarse_flow(x_cur, x_ref)
-        w = torch.sigmoid(self.conf_net(self._conf_input(flow, xc, xr)))
-        return weighted_lsq_params(flow, w, self.motion_model, float(self.downsample))
+        downsample = self.downsample
+        if x_cur.shape[-2] * x_cur.shape[-1] >= 3840 * 2160:
+            downsample = 8
+        flow, xc, xr = self._coarse_flow(x_cur, x_ref, downsample)
+        w = torch.sigmoid(self.conf_net(self._conf_input(flow, xc, xr, downsample)))
+        return weighted_lsq_params(flow, w, self.motion_model, float(downsample))
